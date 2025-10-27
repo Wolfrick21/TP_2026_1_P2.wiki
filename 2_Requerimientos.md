@@ -23,4 +23,4 @@
 * Debe incluir pruebas unitarias para los casos principales.
 
 ## Entradas y Salidas
-*Añadir
+<img width="768" height="392" alt="EntradasSalidas" src="https://github.com/user-attachments/assets/d8bc7d77-6c87-4348-825b-a39c806d8c53" />
